@@ -1,0 +1,9 @@
+sentence-transformers 
+torch 
+numpy==1.26.4 
+llama-index-core 
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+
+## for Fast api
+fastapi uvicorn
